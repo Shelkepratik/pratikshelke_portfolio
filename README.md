@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Pratik Shelke — Portfolio
 
 A responsive personal portfolio built with HTML, CSS and vanilla JavaScript.
@@ -17,3 +18,7 @@ A responsive personal portfolio built with HTML, CSS and vanilla JavaScript.
 
 ## Before publishing
 Check all profile/project links and update any details that have changed. Publish the folder using GitHub Pages, Netlify or Vercel. External Google Fonts and Devicon icons require an internet connection.
+=======
+# pratikshelke_portfolio
+Portfolio
+>>>>>>> 7c1ca853ce324b47e0888d1f5f0308491517e76a
