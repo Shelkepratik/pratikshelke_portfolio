@@ -82,14 +82,54 @@
 
     <section class="section content-section" id="experience">
       <div class="section-heading"><p class="eyebrow">03 — PROFESSIONAL JOURNEY</p><h2>Experience<span>.</span></h2></div>
-      <div class="timeline"><div class="timeline-marker"></div><article class="timeline-card"><div class="timeline-top"><span class="pill">INTERNSHIP</span><span class="date">FEB 2026 — APR 2026</span></div><h3>Machine Learning Intern</h3><h4>GTT Data Solutions Ltd. <span>· Pune, India</span></h4><ul><li>Worked on data handling and preprocessing, preparing datasets for machine learning workflows.</li><li>Performed data preparation tasks to make datasets suitable for model training and evaluation.</li><li>Supported machine learning model development and testing using Python.</li></ul></article></div>
+      <div class="timeline"><div class="timeline-marker"></div><article class="timeline-card"><div class="timeline-top"><span class="pill">INTERNSHIP</span><span class="date">FEB 2026 — APR 2026</span></div><h3>Machine Learning Intern</h3><h4>GTT Data Solutions Ltd. <span>· Pune, India</span></h4><ul><li>Worked with real datasets: cleaned and prepared data, built models and checked how well they worked.</li><li>Collaborated with a small team to research, build and test machine learning models.</li><li>Explained model results to internal stakeholders in clear, simple language.</li></ul></article></div>
     </section>
 
     <section class="section content-section" id="projects">
-      <div class="section-heading"><p class="eyebrow">04 — SELECTED WORK</p><h2>Projects &amp; <span>practice.</span></h2><p class="section-subtitle">A selection of projects and repositories described in my resume.</p></div>
+      <div class="section-heading"><p class="eyebrow">04 — SELECTED WORK</p><h2>Projects &amp; <span>practice.</span></h2><p class="section-subtitle">Projects and live applications featured in my resume.</p></div>
       <div class="project-grid">
-        <article class="project-card featured"><div class="project-top"><span class="project-number">01 / AI APPLICATION</span><span class="project-symbol">✳</span></div><div class="project-art rag-art"><div class="doc-stack"><span>PDF</span><span>Q&amp;A</span><span>AI</span></div><div class="art-caption">RETRIEVE <b>→</b> GENERATE</div></div><h3>RAG Document Q&amp;A Application</h3><p>Built a Python and LangChain application that lets users upload a PDF and ask questions answered from the document's content.</p><ul><li>Separated document loading and retrieval logic into <code>rag.py</code>.</li><li>Built the upload and question interface in <code>app.py</code>.</li><li>Tested with real PDF documents to check answers stayed grounded in source text.</li></ul><div class="tag-row"><span>Python</span><span>LangChain</span><span>RAG</span><span>LLMs</span><span>PDF Loader</span></div><a class="project-link" href="https://github.com/Shelkepratik/RAG_project_Document_loader" target="_blank" rel="noopener">View on GitHub <b>↗</b></a></article>
-        <article class="project-card"><div class="project-top"><span class="project-number">02 / LEARNING REPOSITORY</span><span class="project-symbol">⌘</span></div><div class="project-art repo-art"><div class="terminal"><div class="terminal-bar"><i></i><i></i><i></i></div><p><span>$</span> python practice.py</p><p class="terminal-green">Learning in progress...</p><p><span>$</span> git commit -m "keep building"</p></div></div><h3>AI Engineer Learning Repository</h3><p>Public repository of structured practice and notes across Python, FastAPI, Generative AI, MLOps, DevOps and Linux.</p><ul><li>41 commits of Python practice, including OOP, exception handling, file handling and comprehensions.</li><li>Built FastAPI REST API endpoints in a dedicated repository.</li></ul><div class="tag-row"><span>Python</span><span>FastAPI</span><span>GenAI</span><span>Linux</span><span>Git</span></div><a class="project-link" href="https://github.com/Shelkepratik/AI_Enginner_2026" target="_blank" rel="noopener">View on GitHub <b>↗</b></a><a class="project-link secondary-link" href="https://github.com/Shelkepratik/FastAPI_API-s" target="_blank" rel="noopener">FastAPI repository <b>↗</b></a></article>
+        <article class="project-card featured">
+          <div class="project-top"><span class="project-number">01 / AI WEB APPLICATION</span><span class="project-symbol">✳</span></div>
+          <div class="project-art repo-art"><div class="terminal"><div class="terminal-bar"><i></i><i></i><i></i></div><p><span>$</span> start interview.py</p><p class="terminal-green">AI Interviewer is ready...</p><p><span>$</span> generate_questions(resume)</p></div></div>
+          <h3>AI Interviewer — Interview Practice Web App</h3>
+          <p>Built an AI-powered web app where users can practise job interviews through text or video, using their own resume to generate relevant questions.</p>
+          <ul>
+            <li>Generated interview questions from uploaded resumes and added answer scoring with feedback.</li>
+            <li>Added a Resume Advisor to suggest improvements for GenAI roles.</li>
+            <li>Implemented sign-up, login, admin user management and password reset by email.</li>
+            <li>Containerized with Docker and deployed online on Render.</li>
+          </ul>
+          <div class="tag-row"><span>Python</span><span>Streamlit</span><span>LLM API</span><span>SQLite</span><span>Docker</span><span>Render</span></div>
+          <a class="project-link" href="https://ai-interviewer-main-xhei.onrender.com" target="_blank" rel="noopener">Live Demo <b>↗</b></a>
+          <a class="project-link secondary-link" href="https://github.com/Shelkepratik/ai-interviewer-main" target="_blank" rel="noopener">View on GitHub <b>↗</b></a>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span class="project-number">02 / GENERATIVE AI</span><span class="project-symbol">⌘</span></div>
+          <div class="project-art rag-art"><div class="doc-stack"><span>PDF</span><span>Q&amp;A</span><span>AI</span></div><div class="art-caption">RETRIEVE <b>→</b> GENERATE</div></div>
+          <h3>RAG Document Q&amp;A Application</h3>
+          <p>Created an application where users upload a PDF and ask questions answered using the document's content.</p>
+          <ul>
+            <li>Used Python and LangChain to load documents and retrieve relevant content for answers.</li>
+            <li>Kept document loading and answer logic in <code>rag.py</code>, with the upload and question interface in <code>app.py</code>.</li>
+            <li>Tested with real PDFs, including a sample medical report, to check answer relevance.</li>
+          </ul>
+          <div class="tag-row"><span>Python</span><span>LangChain</span><span>RAG</span><span>LLMs</span><span>PDF Loader</span></div>
+          <a class="project-link" href="https://github.com/Shelkepratik/RAG_project_Document_loader" target="_blank" rel="noopener">View on GitHub <b>↗</b></a>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span class="project-number">03 / PERSONAL WEBSITE</span><span class="project-symbol">↗</span></div>
+          <div class="project-art portfolio-art"><div class="portfolio-art-inner"><span>PS</span><b>PERSONAL<br>PORTFOLIO</b><small>DESIGN · BUILD · DEPLOY</small></div></div>
+          <h3>Personal Portfolio Website</h3>
+          <p>Designed and built a responsive personal website to present my skills, experience, education and development projects.</p>
+          <ul>
+            <li>Created sections for About, Skills, Experience, Projects, Education, Certifications and Contact.</li>
+            <li>Added links to my resume, GitHub and LinkedIn to make it easy for recruiters to connect.</li>
+            <li>Published the website using GitHub Pages.</li>
+          </ul>
+          <div class="tag-row"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>GitHub Pages</span></div>
+          <a class="project-link" href="https://shelkepratik.github.io/pratikshelke_portfolio/" target="_blank" rel="noopener">Live Demo <b>↗</b></a>
+          <a class="project-link secondary-link" href="https://github.com/Shelkepratik/pratikshelke_portfolio" target="_blank" rel="noopener">View on GitHub <b>↗</b></a>
+        </article>
       </div>
     </section>
 

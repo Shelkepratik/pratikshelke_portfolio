@@ -4,7 +4,7 @@ A responsive personal portfolio built with HTML, CSS and vanilla JavaScript.
 
 ## Run locally
 1. Extract the ZIP file.
-2. Open the `pratik_portfolio` folder in VS Code.
+2. Open the `pratikshelke_portfolio` folder in VS Code.
 3. Open `index.html` in a browser, or use the VS Code Live Server extension.
 
 ## Customize
